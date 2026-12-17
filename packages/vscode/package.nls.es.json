@@ -1,0 +1,7 @@
+{
+  "description": "Novelas visuales de Sumi en VS Code: jugar desde aquí, fijar ID de línea, flujo de la historia",
+  "command.play": "Jugar desde aquí",
+  "command.pinLineIds": "Fijar ID de línea",
+  "command.showFlow": "Mostrar flujo de la historia",
+  "task.port": "Puerto en el que escucha el servidor de desarrollo."
+}

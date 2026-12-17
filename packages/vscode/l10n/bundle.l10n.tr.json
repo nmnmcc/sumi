@@ -1,0 +1,17 @@
+{
+  "dev server ({0})": "geliştirme sunucusu ({0})",
+  "Open a story of a Sumi project first.": "Önce bir Sumi projesinin hikâyesini açın.",
+  "{0} is not a story of a Sumi project: it is not in the story root of a project whose tsconfig.json configures @sumi/content-mapper.": "{0} bir Sumi projesinin hikâyesi değil: tsconfig.json dosyası @sumi/content-mapper'ı yapılandıran bir projenin hikâye klasöründe değil.",
+  "TypeScript's language server is not available: {0}": "TypeScript dil sunucusu kullanılamıyor: {0}",
+  "Vite is not installed in {0}: add it to the project's devDependencies.": "Vite {0} içinde kurulu değil: projenin devDependencies bölümüne ekleyin.",
+  "The dev server stopped before it was ready: see the terminal \"{0}\".": "Geliştirme sunucusu hazır olmadan durdu: \"{0}\" terminaline bakın.",
+  "The dev server did not answer within a minute: see the terminal \"{0}\".": "Geliştirme sunucusu bir dakika içinde yanıt vermedi: \"{0}\" terminaline bakın.",
+  "Story flow": "Hikâye akışı",
+  "This project has no stories yet.": "Bu projede henüz hikâye yok.",
+  "jumps to": "atlar",
+  "calls, then comes back": "çağırır, sonra geri döner",
+  "Play from here": "Buradan oyna",
+  "Starting the dev server…": "Geliştirme sunucusu başlatılıyor…",
+  "Every line ID in this story is pinned already.": "Bu hikâyedeki tüm satır kimlikleri zaten sabitlenmiş.",
+  "Line IDs pinned: {0}": "Sabitlenen satır kimlikleri: {0}"
+}

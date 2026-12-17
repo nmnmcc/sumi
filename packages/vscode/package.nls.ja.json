@@ -1,0 +1,7 @@
+{
+  "description": "VS Code で Sumi のビジュアルノベル: ここからプレイ、行 ID の固定、ストーリーの流れ",
+  "command.play": "ここからプレイ",
+  "command.pinLineIds": "行 ID を固定",
+  "command.showFlow": "ストーリーの流れを表示",
+  "task.port": "開発サーバーが待ち受けるポート。"
+}

@@ -1,0 +1,7 @@
+{
+  "description": "在 VS Code 中写 Sumi 视觉小说：从此处试玩、固定行 ID、剧情流程",
+  "command.play": "从此处试玩",
+  "command.pinLineIds": "固定行 ID",
+  "command.showFlow": "显示剧情流程",
+  "task.port": "开发服务器监听的端口。"
+}

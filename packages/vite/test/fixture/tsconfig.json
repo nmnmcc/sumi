@@ -1,0 +1,10 @@
+{
+  "extends": "../../../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "types": ["vite/client"]
+  },
+  "contentMappers": [{ "package": "@sumi/content-mapper", "options": {} }],
+  "include": ["src", "story", "../../client.d.ts"]
+}

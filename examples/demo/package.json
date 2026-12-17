@@ -1,0 +1,32 @@
+{
+  "name": "demo",
+  "private": true,
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "sumi check",
+    "explore": "sumi explore",
+    "play": "sumi play",
+    "test": "vitest run",
+    "typecheck": "tsc --runExternalCode --noEmit -p ."
+  },
+  "dependencies": {
+    "effect": "4.2.1",
+    "@sumi/core": "workspace:*",
+    "@sumi/web": "workspace:*"
+  },
+  "devDependencies": {
+    "@effect/platform-node": "4.2.1",
+    "@sumi/browser-testing": "workspace:*",
+    "@sumi/cli": "workspace:*",
+    "@sumi/compiler": "workspace:*",
+    "@sumi/content-mapper": "workspace:*",
+    "@sumi/vite": "workspace:*",
+    "typescript": "7.1.1-rc",
+    "vite": "8.4.4"
+  },
+  "description": "末班车 (The Last Train): Sumi's demo game"
+}

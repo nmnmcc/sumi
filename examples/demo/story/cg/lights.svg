@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <radialGradient id="lamp">
+      <stop offset="0" stop-color="#fffbe8"/>
+      <stop offset="0.25" stop-color="#ffe9a8" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9a8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="rain" width="34" height="80" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
+      <line x1="17" y1="0" x2="17" y2="40" stroke="#e8eefc" stroke-opacity="0.45" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#05070f"/>
+  <path d="M800 380 420 900H1180Z" fill="url(#beam)"/>
+  <path d="M640 900 792 420H808L960 900" fill="none" stroke="#3a3f52" stroke-width="10"/>
+  <circle cx="742" cy="380" r="150" fill="url(#lamp)"/>
+  <circle cx="858" cy="380" r="150" fill="url(#lamp)"/>
+  <circle cx="800" cy="300" r="70" fill="url(#lamp)" opacity="0.7"/>
+  <rect width="1600" height="900" fill="url(#rain)"/>
+</svg>

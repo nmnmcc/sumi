@@ -1,0 +1,7 @@
+{
+  "description": "Sumi visual novels in VS Code: play from here, pin line IDs, story flow",
+  "command.play": "Play from Here",
+  "command.pinLineIds": "Pin Line IDs",
+  "command.showFlow": "Show Story Flow",
+  "task.port": "The port the dev server listens on."
+}

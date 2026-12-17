@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070b1d"/>
+      <stop offset="1" stop-color="#232c4a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ffe3a0" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffe3a0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rain" width="36" height="90" patternUnits="userSpaceOnUse" patternTransform="rotate(10)">
+      <line x1="18" y1="0" x2="18" y2="34" stroke="#a9bce0" stroke-opacity="0.3" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <path d="M0 560 230 360 430 500 650 300 910 530 1130 350 1370 510 1600 390V900H0Z" fill="#121831"/>
+  <path d="M0 600 300 470 560 580 820 450 1100 600 1400 480 1600 560V900H0Z" fill="#0d1226"/>
+  <rect y="700" width="1600" height="40" fill="#1a1d27"/>
+  <path d="M0 760H1600M0 800H1600" stroke="#5b6072" stroke-width="6"/>
+  <path d="M0 640H1600V700H0Z" fill="#2c3040"/>
+  <rect y="636" width="1600" height="10" fill="#c7b35a"/>
+  <g fill="#1b1e2a">
+    <rect x="1180" y="250" width="16" height="390"/>
+    <rect x="1146" y="234" width="84" height="22" rx="6"/>
+  </g>
+  <circle cx="1188" cy="275" r="190" fill="url(#glow)"/>
+  <ellipse cx="1188" cy="640" rx="220" ry="18" fill="#ffe3a0" opacity="0.18"/>
+  <g transform="translate(300 430)">
+    <rect width="220" height="96" rx="10" fill="#d9d3c1"/>
+    <rect x="44" y="24" width="132" height="40" rx="12" fill="#2f3a5a"/>
+    <rect x="58" y="32" width="30" height="16" rx="3" fill="#d9d3c1"/>
+    <rect x="96" y="32" width="30" height="16" rx="3" fill="#d9d3c1"/>
+    <rect x="134" y="32" width="30" height="16" rx="3" fill="#d9d3c1"/>
+    <circle cx="74" cy="72" r="8" fill="#2f3a5a"/>
+    <circle cx="146" cy="72" r="8" fill="#2f3a5a"/>
+    <rect x="104" y="96" width="12" height="114" fill="#1b1e2a"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#rain)"/>
+</svg>

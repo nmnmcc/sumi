@@ -1,0 +1,17 @@
+{
+  "dev server ({0})": "開発サーバー ({0})",
+  "Open a story of a Sumi project first.": "先に Sumi プロジェクトのストーリーを開いてください。",
+  "{0} is not a story of a Sumi project: it is not in the story root of a project whose tsconfig.json configures @sumi/content-mapper.": "{0} は Sumi プロジェクトのストーリーではありません。tsconfig.json で @sumi/content-mapper を設定しているプロジェクトのストーリー ルートの中にありません。",
+  "TypeScript's language server is not available: {0}": "TypeScript の言語サーバーを利用できません: {0}",
+  "Vite is not installed in {0}: add it to the project's devDependencies.": "{0} に Vite がインストールされていません。プロジェクトの devDependencies に追加してください。",
+  "The dev server stopped before it was ready: see the terminal \"{0}\".": "開発サーバーが準備完了前に停止しました。ターミナル「{0}」を確認してください。",
+  "The dev server did not answer within a minute: see the terminal \"{0}\".": "開発サーバーが 1 分以内に応答しませんでした。ターミナル「{0}」を確認してください。",
+  "Story flow": "ストーリーの流れ",
+  "This project has no stories yet.": "このプロジェクトにはまだストーリーがありません。",
+  "jumps to": "ジャンプ",
+  "calls, then comes back": "呼び出して戻る",
+  "Play from here": "ここからプレイ",
+  "Starting the dev server…": "開発サーバーを起動しています…",
+  "Every line ID in this story is pinned already.": "このストーリーの行 ID はすべて固定済みです。",
+  "Line IDs pinned: {0}": "固定した行 ID: {0}"
+}

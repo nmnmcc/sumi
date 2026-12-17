@@ -1,0 +1,7 @@
+{
+  "description": "Romans visuels Sumi dans VS Code : jouer à partir d’ici, fixer les identifiants de ligne, déroulement de l’histoire",
+  "command.play": "Jouer à partir d’ici",
+  "command.pinLineIds": "Fixer les identifiants de ligne",
+  "command.showFlow": "Afficher le déroulement de l’histoire",
+  "task.port": "Port sur lequel écoute le serveur de développement."
+}

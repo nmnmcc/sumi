@@ -1,0 +1,17 @@
+{
+  "dev server ({0})": "server pengembangan ({0})",
+  "Open a story of a Sumi project first.": "Buka cerita dari proyek Sumi terlebih dahulu.",
+  "{0} is not a story of a Sumi project: it is not in the story root of a project whose tsconfig.json configures @sumi/content-mapper.": "{0} bukan cerita dari proyek Sumi: berkas ini tidak berada di folder cerita proyek yang tsconfig.json-nya mengonfigurasi @sumi/content-mapper.",
+  "TypeScript's language server is not available: {0}": "Server bahasa TypeScript tidak tersedia: {0}",
+  "Vite is not installed in {0}: add it to the project's devDependencies.": "Vite tidak terpasang di {0}: tambahkan ke devDependencies proyek.",
+  "The dev server stopped before it was ready: see the terminal \"{0}\".": "Server pengembangan berhenti sebelum siap: lihat terminal \"{0}\".",
+  "The dev server did not answer within a minute: see the terminal \"{0}\".": "Server pengembangan tidak merespons dalam satu menit: lihat terminal \"{0}\".",
+  "Story flow": "Alur cerita",
+  "This project has no stories yet.": "Proyek ini belum memiliki cerita.",
+  "jumps to": "melompat ke",
+  "calls, then comes back": "memanggil, lalu kembali",
+  "Play from here": "Mainkan dari sini",
+  "Starting the dev server…": "Memulai server pengembangan…",
+  "Every line ID in this story is pinned already.": "Semua ID baris di cerita ini sudah disematkan.",
+  "Line IDs pinned: {0}": "ID baris yang disematkan: {0}"
+}

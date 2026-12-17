@@ -1,0 +1,100 @@
+{
+  "name": "sumi-vscode",
+  "displayName": "Sumi",
+  "description": "%description%",
+  "version": "0.1.0",
+  "publisher": "sumi",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "vscode": "^1.126.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "main": "./dist/extension.cjs",
+  "l10n": "./l10n",
+  "extensionDependencies": [
+    "typescriptteam.native-preview"
+  ],
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "sumi.play",
+        "title": "%command.play%",
+        "category": "Sumi",
+        "icon": "$(play)"
+      },
+      {
+        "command": "sumi.pinLineIds",
+        "title": "%command.pinLineIds%",
+        "category": "Sumi"
+      },
+      {
+        "command": "sumi.showFlow",
+        "title": "%command.showFlow%",
+        "category": "Sumi",
+        "icon": "$(type-hierarchy)"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "sumi.play",
+          "when": "editorLangId == markdown"
+        },
+        {
+          "command": "sumi.pinLineIds",
+          "when": "editorLangId == markdown"
+        },
+        {
+          "command": "sumi.showFlow",
+          "when": "editorLangId == markdown"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "sumi.showFlow",
+          "when": "resourceExtname == .md",
+          "group": "navigation"
+        }
+      ]
+    },
+    "taskDefinitions": [
+      {
+        "type": "sumi",
+        "required": [
+          "port"
+        ],
+        "properties": {
+          "port": {
+            "type": "number",
+            "description": "%task.port%"
+          }
+        }
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node build.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p .",
+    "package": "node build.ts && vsce package --no-dependencies"
+  },
+  "dependencies": {
+    "@effect/platform-node": "4.2.1",
+    "@sumi/compiler": "workspace:*",
+    "effect": "4.2.1"
+  },
+  "devDependencies": {
+    "@sumi/browser-testing": "workspace:*",
+    "@types/vscode": "1.125.0",
+    "@vscode/vsce": "4.1.1",
+    "esbuild": "0.28.2",
+    "typescript": "7.1.1-rc"
+  }
+}

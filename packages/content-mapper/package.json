@@ -1,0 +1,42 @@
+{
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "name": "@sumi/content-mapper",
+  "description": "TypeScript 7.1 content mapper for Sumi Markdown stories",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "sumi-content-mapper": "./src/main.ts"
+  },
+  "typescript": {
+    "contentMapper": {
+      "exec": [
+        "node",
+        "src/main.ts"
+      ],
+      "compilerOptions": [],
+      "dynamicConfig": false,
+      "extensions": [
+        ".md"
+      ]
+    }
+  },
+  "dependencies": {
+    "effect": "4.2.1",
+    "@effect/platform-node": "4.2.1",
+    "@sumi/compiler": "workspace:*"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "files": [
+    "src"
+  ],
+  "devDependencies": {
+    "@sumi/core": "workspace:*",
+    "typescript": "7.1.1-rc"
+  }
+}

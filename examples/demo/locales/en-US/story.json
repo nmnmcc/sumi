@@ -1,0 +1,126 @@
+{
+  "game:title": {
+    "source": "末班车",
+    "text": "The Last Train"
+  },
+  "cast:阿遥": {
+    "source": "阿遥",
+    "text": "Ayao"
+  },
+  "cast:站长": {
+    "source": "站长",
+    "text": "Stationmaster"
+  },
+  "start.md:sb5dyz": {
+    "source": "山里的小站，只剩一盏灯还亮着。",
+    "text": "A small station in the mountains. Only one lamp is still lit."
+  },
+  "start.md:oxikyf": {
+    "source": "雨下得很大。口袋里有 {0} 枚硬币，一张票要两枚。",
+    "text": "It’s pouring. You have {0} coins in your pocket; a ticket costs two."
+  },
+  "start.md:q2ki8f": {
+    "source": "你也在等末班车吗？",
+    "text": "Are you waiting for the last train too?"
+  },
+  "start.md:9dia78": {
+    "source": "我叫阿遥。离进站还有 {0} 分钟呢。",
+    "text": "I’m Ayao. It’s still {0} minutes until it gets in."
+  },
+  "start.md:1ck73yf": {
+    "source": "她的伞在滴水，她却好像一点也不在意。",
+    "text": "Her umbrella is dripping, but she doesn’t seem to mind at all."
+  },
+  "start.md:1e306uy": {
+    "source": "和她聊聊",
+    "text": "Talk with her"
+  },
+  "start.md:xz6yrm": {
+    "source": "我每个月都坐这班车回家。",
+    "text": "I take this train home every month."
+  },
+  "start.md:xa5g93": {
+    "source": "问问站长车会不会晚点",
+    "text": "Ask the stationmaster if the train is late"
+  },
+  "start.md:cbxpuk": {
+    "source": "去候车室避雨",
+    "text": "Shelter in the waiting room"
+  },
+  "start.md:cuukhz": {
+    "source": "雨好像小了一点。",
+    "text": "The rain seems to be letting up a little."
+  },
+  "speaker:？？？": {
+    "source": "？？？",
+    "text": "???"
+  },
+  "start.md:5s1hbo": {
+    "source": "这么晚了，还有客人啊。",
+    "text": "Still a passenger, at this hour?"
+  },
+  "start.md:1xlqkqb": {
+    "source": "我是这儿的站长。山那边雨大，车要晚一会儿。",
+    "text": "I’m the stationmaster here. It’s raining hard over the mountain, so the train will be a little late."
+  },
+  "start.md:14yh6m4": {
+    "source": "大概晚 {0} 分钟吧。",
+    "text": "About {0} minutes, I’d say."
+  },
+  "start.md:dfwjkt": {
+    "source": "远处亮起了车灯。",
+    "text": "Headlights appear in the distance."
+  },
+  "start.md:iyl0xk": {
+    "source": "我的票……好像弄丢了。",
+    "text": "My ticket… I think I’ve lost it."
+  },
+  "start.md:1ty0jx2": {
+    "source": "替她也买一张票",
+    "text": "Buy her a ticket too"
+  },
+  "start.md:1iowc2z": {
+    "source": "陪她等雨停",
+    "text": "Wait with her for the rain to stop"
+  },
+  "start.md:ty0bsr": {
+    "source": "一个人上车",
+    "text": "Board alone"
+  },
+  "start.md:1i4adyx": {
+    "source": "……谢谢你。",
+    "text": "…Thank you."
+  },
+  "waiting-room.md:loaaxz": {
+    "source": "候车室里有一只旧炉子，还留着一点余温。",
+    "text": "There’s an old stove in the waiting room, still a little warm."
+  },
+  "waiting-room.md:otilcg": {
+    "source": "长椅下面，好像有什么东西在发光。",
+    "text": "Something under the bench seems to be glinting."
+  },
+  "waiting-room.md:1irzoko": {
+    "source": "是一枚硬币。现在口袋里有 {0} 枚了。",
+    "text": "It’s a coin. Now you have {0} in your pocket."
+  },
+  "ending.md:e5vtgs": {
+    "source": "下个月，还坐这班车吗？",
+    "text": "Next month… will you take this train again?"
+  },
+  "ending.md:1mlavva": {
+    "source": "窗外，雨停了。",
+    "text": "Outside the window, the rain has stopped."
+  },
+  "ending.md:8tl0ar": {
+    "source": "末班车开走了。",
+    "text": "The last train pulls away."
+  },
+  "ending.md:6psd9c": {
+    "source": "下一班是明早六点。炉子还热着，进来吧。",
+    "text": "The next one is at six tomorrow morning. The stove’s still warm—come on in."
+  },
+  "ending.md:tj9b62": {
+    "source": "车门关上的时候，她还站在站台上。",
+    "text": "As the doors close, she is still standing on the platform."
+  }
+}

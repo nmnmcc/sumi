@@ -1,0 +1,540 @@
+/*
+ * Sumi's default look, built on Baseline web features (SPEC.md 8.4).
+ *
+ * Everything is in the `sumi` cascade layer, so a game's own CSS, unlayered,
+ * wins over it whatever its selectors: restyle by setting the variables
+ * below on `.sumi-player`, or with rules of your own on the class names the
+ * default features render (`DefaultStage`, `DefaultTextbox`, …).
+ *
+ * The player keeps the stage's aspect ratio and fits the viewport; sizes
+ * inside are relative to its height (`cqh`), so the layout scales as a whole.
+ *
+ * Every text carries its language (`lang`, `dir`): the interface's, or the
+ * story's, which may differ. The browser picks fonts, line breaks and
+ * hyphenation by it, and the interface mirrors with the direction (logical
+ * properties throughout). The stage does not: it is a picture, and `left`
+ * on it is the picture's left.
+ */
+
+@layer sumi.base, sumi.features, sumi.preferences;
+
+@layer sumi.base {
+  .sumi-player {
+    --sumi-aspect: 16 / 9;
+    /*
+     * Generic families, which the browser resolves by each text's language:
+     * Japanese gets Japanese glyphs, Arabic an Arabic font. Fonts named for
+     * one script would give the others its glyphs (kanji shaped as hanzi),
+     * and `system-ui` is the system's font for the system's language. A game
+     * naming its fonts can do so per language, with `:lang()`.
+     */
+    --sumi-font: serif;
+    --sumi-ui-font: sans-serif;
+    --sumi-text: #f4f1ea;
+    --sumi-muted: #b9b4aa;
+    --sumi-accent: #e6b45c;
+    --sumi-backdrop: #000;
+    --sumi-curtain: #000;
+    --sumi-panel: rgb(14 14 22 / 0.78);
+    --sumi-screen: rgb(10 10 16 / 0.94);
+    --sumi-button: rgb(255 255 255 / 0.08);
+    --sumi-button-hover: rgb(255 255 255 / 0.18);
+    --sumi-radius: 0.8cqh;
+
+    position: relative;
+    box-sizing: border-box;
+    inline-size: min(100dvw, 100dvh * 16 / 9);
+    aspect-ratio: var(--sumi-aspect);
+    margin: auto;
+    overflow: clip;
+    container-type: size;
+    color-scheme: dark;
+    background: var(--sumi-backdrop);
+    color: var(--sumi-text);
+    font-family: var(--sumi-ui-font);
+    font-size: 2.6cqh;
+    /* Long words break: hyphenated where the browser knows the language's hyphenation. */
+    overflow-wrap: break-word;
+    hyphens: auto;
+    /* An enhancement (not Baseline): no selection when clicking through lines. */
+    user-select: none;
+  }
+
+  /* Korean breaks lines at the spaces between words, not between syllables… */
+  .sumi-player:lang(ko),
+  .sumi-player :lang(ko) {
+    word-break: keep-all;
+  }
+
+  /* …and text in another language within it breaks as that language does (Japanese anywhere). */
+  .sumi-player :not(:lang(ko)) {
+    word-break: normal;
+  }
+
+  .sumi-player *,
+  .sumi-player *::before,
+  .sumi-player *::after {
+    box-sizing: inherit;
+  }
+
+  .sumi-player :is(button, .sumi-file-button) {
+    font: inherit;
+    color: inherit;
+    background: var(--sumi-button);
+    border: 1px solid rgb(255 255 255 / 0.2);
+    border-radius: var(--sumi-radius);
+    padding: 0.5em 1.1em;
+    cursor: pointer;
+  }
+
+  .sumi-player :is(button:hover:not(:disabled), .sumi-file-button:hover) {
+    background: var(--sumi-button-hover);
+  }
+
+  .sumi-player button:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+
+  .sumi-player :is(:focus-visible, .sumi-file-button:focus-within) {
+    outline: 0.3cqh solid var(--sumi-accent);
+    outline-offset: 0.2cqh;
+  }
+
+  .sumi-visually-hidden {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: clip;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  /* The screens: native modal dialogs, in the top layer. A dialog is laid
+     out against the viewport there, so it takes the player's size (`cq*`,
+     from its container in the document) and is centred, as the player is
+     when it fills the page. */
+  .sumi-screen {
+    inline-size: 100cqw;
+    block-size: 100cqh;
+    max-inline-size: none;
+    max-block-size: none;
+    padding: 4cqh 6cqh;
+    border: 0;
+    border-radius: 0;
+    background: var(--sumi-screen);
+    color: var(--sumi-text);
+    font-family: var(--sumi-ui-font);
+    font-size: 2.6cqh;
+    overflow: clip;
+  }
+
+  .sumi-screen[open] {
+    display: flex;
+    flex-direction: column;
+    gap: 2cqh;
+  }
+
+  .sumi-screen::backdrop {
+    background: rgb(0 0 0 / 0.6);
+  }
+}
+
+@layer sumi.features {
+  /* -- the scene: stage and textbox ---------------------------------------- */
+
+  .sumi-scene {
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+  }
+
+  .sumi-scene:focus-visible {
+    outline-offset: -0.3cqh;
+  }
+
+  .sumi-idle .sumi-scene {
+    cursor: default;
+  }
+
+  .sumi-stage,
+  .sumi-sprites {
+    position: absolute;
+    inset: 0;
+  }
+
+  .sumi-picture {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+  }
+
+  .sumi-sprite {
+    position: absolute;
+    inset-block-end: 0;
+    block-size: 92%;
+    translate: -50% 0;
+    animation: sumi-fade-in 200ms ease both;
+  }
+
+  .sumi-sprite img {
+    block-size: 100%;
+  }
+
+  /* Art not delivered yet. */
+  .sumi-sprite-missing {
+    display: grid;
+    place-items: center;
+    inline-size: 22cqh;
+    block-size: 70%;
+    border: 0.3cqh dashed var(--sumi-muted);
+    border-radius: var(--sumi-radius);
+    background: rgb(255 255 255 / 0.06);
+    color: var(--sumi-muted);
+    text-align: center;
+    align-content: center;
+    gap: 0.4em;
+  }
+
+  .sumi-sprite-expr {
+    font-size: 0.85em;
+  }
+
+  /*
+   * Transitions, `--sumi-duration` long. `dissolve`: the new picture fades in
+   * over the old one, which goes once the animations finish (or fades out when
+   * nothing replaces it). `fade`: the curtain darkens the screen, the pictures
+   * swap at its darkest, and it lifts.
+   */
+  .sumi-entering.sumi-dissolve {
+    animation: sumi-fade-in var(--sumi-duration) ease both;
+  }
+
+  .sumi-leaving.sumi-dissolve:not(.sumi-replaced) {
+    animation: sumi-fade-out var(--sumi-duration) ease both;
+  }
+
+  .sumi-entering.sumi-fade {
+    animation: sumi-swap-in var(--sumi-duration) step-end both;
+  }
+
+  .sumi-leaving.sumi-fade {
+    animation: sumi-swap-out var(--sumi-duration) step-end both;
+  }
+
+  .sumi-curtain {
+    position: absolute;
+    inset: 0;
+    background: var(--sumi-curtain);
+    pointer-events: none;
+    animation: sumi-curtain var(--sumi-duration) ease-in-out both;
+  }
+
+  .sumi-textbox {
+    position: absolute;
+    inset-inline: 3%;
+    inset-block-end: 9%;
+    min-block-size: 24%;
+    padding: 2.2cqh 3cqh;
+    border-radius: var(--sumi-radius);
+    background: var(--sumi-panel);
+    font-family: var(--sumi-font);
+    font-size: 3.3cqh;
+    line-height: 1.7;
+  }
+
+  .sumi-textbox.sumi-empty {
+    display: none;
+  }
+
+  .sumi-speaker {
+    margin: 0 0 0.4em;
+    font-weight: 700;
+    color: var(--sumi-accent);
+  }
+
+  .sumi-line {
+    margin: 0;
+    white-space: pre-wrap;
+  }
+
+  .sumi-unrevealed {
+    visibility: hidden;
+  }
+
+  /* Italic where the font has it; scripts without italics (Han, Arabic, Thai…) stay upright, not slanted. */
+  .sumi-quote .sumi-line {
+    font-style: italic;
+    font-synthesis-style: none;
+    text-align: center;
+  }
+
+  /* -- over the scene ------------------------------------------------------ */
+
+  .sumi-choices {
+    position: absolute;
+    inset: 8% 15% 36%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2cqh;
+  }
+
+  .sumi-choice {
+    font-family: var(--sumi-font);
+    font-size: 3.2cqh;
+    background: var(--sumi-panel);
+  }
+
+  .sumi-choice:hover:not(:disabled) {
+    border-color: var(--sumi-accent);
+  }
+
+  .sumi-quick-menu {
+    position: absolute;
+    inset-inline-end: 3%;
+    inset-block-end: 2%;
+    display: flex;
+    gap: 0.6cqh;
+    font-size: 2.1cqh;
+  }
+
+  .sumi-quick-menu button {
+    padding: 0.3em 0.8em;
+    background: transparent;
+    border-color: transparent;
+    color: var(--sumi-muted);
+  }
+
+  .sumi-quick-menu button[aria-pressed="true"] {
+    color: var(--sumi-accent);
+  }
+
+  .sumi-ended,
+  .sumi-error {
+    position: absolute;
+    inset: 25% 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2cqh;
+    padding: 3cqh;
+    border-radius: var(--sumi-radius);
+    background: var(--sumi-screen);
+    text-align: center;
+  }
+
+  .sumi-ended p {
+    margin: 0;
+    font-family: var(--sumi-font);
+    font-size: 6cqh;
+  }
+
+  .sumi-error-target {
+    color: var(--sumi-muted);
+    font-family: monospace;
+  }
+
+  /* The runtime's message, for the developer: in English, left to right. */
+  .sumi-error-message {
+    max-inline-size: 100%;
+    max-block-size: 50%;
+    margin: 0;
+    overflow: auto;
+    color: var(--sumi-muted);
+    font-family: monospace;
+    font-size: 0.8em;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    hyphens: manual;
+    text-align: start;
+  }
+
+  .sumi-notice {
+    position: absolute;
+    inset-block-start: 3%;
+    inset-inline-end: 3%;
+    margin: 0;
+    padding: 0.6em 1.2em;
+    border-radius: var(--sumi-radius);
+    background: var(--sumi-screen);
+  }
+
+  .sumi-notice:empty {
+    display: none;
+  }
+
+  /* -- screens ------------------------------------------------------------- */
+
+  .sumi-title {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8cqh;
+  }
+
+  .sumi-title h1 {
+    margin: 0;
+    font-family: var(--sumi-font);
+    font-size: 9cqh;
+    font-weight: 600;
+  }
+
+  .sumi-title nav {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6cqh;
+    min-inline-size: 30%;
+  }
+
+  .sumi-screen :is(header, footer) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2cqh;
+  }
+
+  .sumi-screen footer {
+    justify-content: flex-end;
+  }
+
+  .sumi-screen h2 {
+    margin: 0;
+    font-family: var(--sumi-font);
+    font-size: 5cqh;
+    font-weight: 600;
+  }
+
+  .sumi-status {
+    margin: 0;
+    margin-inline-end: auto;
+    color: var(--sumi-accent);
+  }
+
+  .sumi-placeholder[open] {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .sumi-slots {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 1.6cqh;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .sumi-slot {
+    inline-size: 100%;
+    block-size: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4em;
+    text-align: start;
+    overflow: clip;
+  }
+
+  .sumi-slot-number {
+    color: var(--sumi-accent);
+    font-weight: 700;
+  }
+
+  .sumi-slot-time,
+  .sumi-slot-empty {
+    color: var(--sumi-muted);
+    font-size: 0.85em;
+  }
+
+  /* At most two lines of the saved line. */
+  .sumi-slot-preview {
+    max-block-size: 2lh;
+    overflow: clip;
+    font-family: var(--sumi-font);
+  }
+
+  .sumi-backlog-entries {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2cqh;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    list-style: none;
+    font-family: var(--sumi-font);
+    line-height: 1.6;
+    user-select: text;
+  }
+
+  .sumi-backlog-entries .sumi-speaker {
+    display: block;
+    margin: 0;
+  }
+
+  .sumi-setting {
+    display: grid;
+    grid-template-columns: 1fr 8em;
+    align-items: center;
+    gap: 2cqh;
+  }
+
+  .sumi-setting label {
+    display: grid;
+    grid-template-columns: 12em 1fr;
+    align-items: center;
+    gap: 2cqh;
+  }
+
+  .sumi-setting input {
+    /* An enhancement (not Baseline): the slider in the theme's colour. */
+    accent-color: var(--sumi-accent);
+  }
+
+  .sumi-setting output {
+    color: var(--sumi-muted);
+  }
+
+  @keyframes sumi-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes sumi-fade-out {
+    from { opacity: 1; }
+    to { opacity: 0; }
+  }
+
+  @keyframes sumi-swap-in {
+    0% { opacity: 0; }
+    50%, 100% { opacity: 1; }
+  }
+
+  @keyframes sumi-swap-out {
+    0% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+
+  @keyframes sumi-curtain {
+    0%, 100% { opacity: 0; }
+    50% { opacity: 1; }
+  }
+}
+
+/* The player's settings in the system win over the features' styles. */
+@layer sumi.preferences {
+  @media (prefers-reduced-motion: reduce) {
+    .sumi-player * {
+      animation-duration: 1ms;
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "dev server ({0})": "serveur de développement ({0})",
+  "Open a story of a Sumi project first.": "Ouvrez d’abord une histoire d’un projet Sumi.",
+  "{0} is not a story of a Sumi project: it is not in the story root of a project whose tsconfig.json configures @sumi/content-mapper.": "{0} n’est pas une histoire d’un projet Sumi : il ne se trouve pas dans le dossier des histoires d’un projet dont le tsconfig.json configure @sumi/content-mapper.",
+  "TypeScript's language server is not available: {0}": "Le serveur de langage TypeScript n’est pas disponible : {0}",
+  "Vite is not installed in {0}: add it to the project's devDependencies.": "Vite n’est pas installé dans {0} : ajoutez-le aux devDependencies du projet.",
+  "The dev server stopped before it was ready: see the terminal \"{0}\".": "Le serveur de développement s’est arrêté avant d’être prêt : voir le terminal « {0} ».",
+  "The dev server did not answer within a minute: see the terminal \"{0}\".": "Le serveur de développement n’a pas répondu en une minute : voir le terminal « {0} ».",
+  "Story flow": "Déroulement de l’histoire",
+  "This project has no stories yet.": "Ce projet n’a pas encore d’histoires.",
+  "jumps to": "saute vers",
+  "calls, then comes back": "appelle, puis revient",
+  "Play from here": "Jouer à partir d’ici",
+  "Starting the dev server…": "Démarrage du serveur de développement…",
+  "Every line ID in this story is pinned already.": "Tous les identifiants de ligne de cette histoire sont déjà fixés.",
+  "Line IDs pinned: {0}": "Identifiants de ligne fixés : {0}"
+}

@@ -1,0 +1,17 @@
+{
+  "dev server ({0})": "開發伺服器（{0}）",
+  "Open a story of a Sumi project first.": "請先開啟一個 Sumi 專案的劇本。",
+  "{0} is not a story of a Sumi project: it is not in the story root of a project whose tsconfig.json configures @sumi/content-mapper.": "{0} 不是 Sumi 專案的劇本：它不在一個 tsconfig.json 設定了 @sumi/content-mapper 的專案的劇本目錄裡。",
+  "TypeScript's language server is not available: {0}": "TypeScript 語言伺服器無法使用：{0}",
+  "Vite is not installed in {0}: add it to the project's devDependencies.": "{0} 中沒有安裝 Vite：請將它加入專案的 devDependencies。",
+  "The dev server stopped before it was ready: see the terminal \"{0}\".": "開發伺服器在就緒前停止了：請查看終端機「{0}」。",
+  "The dev server did not answer within a minute: see the terminal \"{0}\".": "開發伺服器一分鐘內沒有回應：請查看終端機「{0}」。",
+  "Story flow": "劇情流程",
+  "This project has no stories yet.": "這個專案還沒有劇本。",
+  "jumps to": "跳至",
+  "calls, then comes back": "呼叫後返回",
+  "Play from here": "從這裡試玩",
+  "Starting the dev server…": "正在啟動開發伺服器…",
+  "Every line ID in this story is pinned already.": "這個劇本的行 ID 都已固定。",
+  "Line IDs pinned: {0}": "已固定的行 ID：{0}"
+}

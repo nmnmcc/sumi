@@ -1,0 +1,7 @@
+{
+  "description": "Visual novel Sumi trong VS Code: chơi từ đây, ghim ID dòng, mạch truyện",
+  "command.play": "Chơi từ đây",
+  "command.pinLineIds": "Ghim ID dòng",
+  "command.showFlow": "Hiển thị mạch truyện",
+  "task.port": "Cổng mà máy chủ phát triển lắng nghe."
+}

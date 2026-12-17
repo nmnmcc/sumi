@@ -1,0 +1,17 @@
+{
+  "dev server ({0})": "máy chủ phát triển ({0})",
+  "Open a story of a Sumi project first.": "Hãy mở một câu chuyện của dự án Sumi trước.",
+  "{0} is not a story of a Sumi project: it is not in the story root of a project whose tsconfig.json configures @sumi/content-mapper.": "{0} không phải là câu chuyện của dự án Sumi: tệp không nằm trong thư mục câu chuyện của một dự án có tsconfig.json cấu hình @sumi/content-mapper.",
+  "TypeScript's language server is not available: {0}": "Máy chủ ngôn ngữ TypeScript không khả dụng: {0}",
+  "Vite is not installed in {0}: add it to the project's devDependencies.": "Vite chưa được cài đặt trong {0}: hãy thêm vào devDependencies của dự án.",
+  "The dev server stopped before it was ready: see the terminal \"{0}\".": "Máy chủ phát triển đã dừng trước khi sẵn sàng: xem terminal \"{0}\".",
+  "The dev server did not answer within a minute: see the terminal \"{0}\".": "Máy chủ phát triển không phản hồi trong một phút: xem terminal \"{0}\".",
+  "Story flow": "Mạch truyện",
+  "This project has no stories yet.": "Dự án này chưa có câu chuyện nào.",
+  "jumps to": "nhảy đến",
+  "calls, then comes back": "gọi rồi quay lại",
+  "Play from here": "Chơi từ đây",
+  "Starting the dev server…": "Đang khởi động máy chủ phát triển…",
+  "Every line ID in this story is pinned already.": "Mọi ID dòng trong câu chuyện này đều đã được ghim.",
+  "Line IDs pinned: {0}": "ID dòng đã ghim: {0}"
+}

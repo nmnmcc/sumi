@@ -1,0 +1,36 @@
+{
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "name": "@sumi/vite",
+  "description": "Vite plugin: compiles Markdown stories, hot reload, single-file HTML builds",
+  "exports": {
+    ".": "./src/index.ts",
+    "./client": {
+      "types": "./client.d.ts"
+    }
+  },
+  "dependencies": {
+    "effect": "4.2.1",
+    "@effect/platform-node": "4.2.1",
+    "@sumi/compiler": "workspace:*",
+    "@sumi/web": "workspace:*"
+  },
+  "peerDependencies": {
+    "vite": ">=8"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "files": [
+    "src",
+    "client.d.ts"
+  ],
+  "devDependencies": {
+    "vite": "8.4.4",
+    "@sumi/core": "workspace:*",
+    "@sumi/browser-testing": "workspace:*",
+    "@sumi/content-mapper": "workspace:*"
+  }
+}

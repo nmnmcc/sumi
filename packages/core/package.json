@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "name": "@sumi/core",
+  "description": "Sumi runtime: story execution, deterministic replay, view model",
+  "exports": {
+    ".": "./src/index.ts",
+    "./story": "./src/story/index.ts",
+    "./testing": "./src/testing/index.ts",
+    "./names": "./src/story/names.ts"
+  },
+  "dependencies": {
+    "effect": "4.2.1"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "files": [
+    "src"
+  ]
+}

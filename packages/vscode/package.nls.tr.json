@@ -1,0 +1,7 @@
+{
+  "description": "VS Code'da Sumi görsel romanları: buradan oyna, satır kimliklerini sabitle, hikâye akışı",
+  "command.play": "Buradan Oyna",
+  "command.pinLineIds": "Satır Kimliklerini Sabitle",
+  "command.showFlow": "Hikâye Akışını Göster",
+  "task.port": "Geliştirme sunucusunun dinlediği bağlantı noktası."
+}

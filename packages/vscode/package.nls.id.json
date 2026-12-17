@@ -1,0 +1,7 @@
+{
+  "description": "Novel visual Sumi di VS Code: mainkan dari sini, sematkan ID baris, alur cerita",
+  "command.play": "Mainkan dari Sini",
+  "command.pinLineIds": "Sematkan ID Baris",
+  "command.showFlow": "Tampilkan Alur Cerita",
+  "task.port": "Port tempat server pengembangan mendengarkan."
+}

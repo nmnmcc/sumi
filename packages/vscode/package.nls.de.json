@@ -1,0 +1,7 @@
+{
+  "description": "Sumi-Visual-Novels in VS Code: ab hier spielen, Zeilen-IDs fixieren, Story-Ablauf",
+  "command.play": "Ab hier spielen",
+  "command.pinLineIds": "Zeilen-IDs fixieren",
+  "command.showFlow": "Story-Ablauf anzeigen",
+  "task.port": "Der Port, auf dem der Dev-Server lauscht."
+}

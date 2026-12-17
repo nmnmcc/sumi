@@ -1,0 +1,7 @@
+{
+  "description": "Romances visuais do Sumi no VS Code: jogar a partir daqui, fixar IDs de linha, fluxo da história",
+  "command.play": "Jogar a partir daqui",
+  "command.pinLineIds": "Fixar IDs de linha",
+  "command.showFlow": "Mostrar fluxo da história",
+  "task.port": "A porta em que o servidor de desenvolvimento escuta."
+}

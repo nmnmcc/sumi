@@ -1,0 +1,17 @@
+{
+  "dev server ({0})": "डेवलपमेंट सर्वर ({0})",
+  "Open a story of a Sumi project first.": "पहले किसी Sumi प्रोजेक्ट की कहानी खोलें।",
+  "{0} is not a story of a Sumi project: it is not in the story root of a project whose tsconfig.json configures @sumi/content-mapper.": "{0} किसी Sumi प्रोजेक्ट की कहानी नहीं है: यह ऐसे प्रोजेक्ट के कहानी फ़ोल्डर में नहीं है जिसकी tsconfig.json में @sumi/content-mapper कॉन्फ़िगर हो।",
+  "TypeScript's language server is not available: {0}": "TypeScript का लैंग्वेज सर्वर उपलब्ध नहीं है: {0}",
+  "Vite is not installed in {0}: add it to the project's devDependencies.": "{0} में Vite इंस्टॉल नहीं है: इसे प्रोजेक्ट की devDependencies में जोड़ें।",
+  "The dev server stopped before it was ready: see the terminal \"{0}\".": "डेवलपमेंट सर्वर तैयार होने से पहले रुक गया: टर्मिनल \"{0}\" देखें।",
+  "The dev server did not answer within a minute: see the terminal \"{0}\".": "डेवलपमेंट सर्वर ने एक मिनट में जवाब नहीं दिया: टर्मिनल \"{0}\" देखें।",
+  "Story flow": "कहानी का प्रवाह",
+  "This project has no stories yet.": "इस प्रोजेक्ट में अभी कोई कहानी नहीं है।",
+  "jumps to": "पर जाता है",
+  "calls, then comes back": "बुलाता है, फिर लौटता है",
+  "Play from here": "यहाँ से खेलें",
+  "Starting the dev server…": "डेवलपमेंट सर्वर शुरू हो रहा है…",
+  "Every line ID in this story is pinned already.": "इस कहानी की सभी पंक्ति ID पहले से पिन हैं।",
+  "Line IDs pinned: {0}": "पिन की गई पंक्ति ID: {0}"
+}

@@ -1,0 +1,17 @@
+{
+  "dev server ({0})": "เซิร์ฟเวอร์สำหรับพัฒนา ({0})",
+  "Open a story of a Sumi project first.": "โปรดเปิดเรื่องของโปรเจกต์ Sumi ก่อน",
+  "{0} is not a story of a Sumi project: it is not in the story root of a project whose tsconfig.json configures @sumi/content-mapper.": "{0} ไม่ใช่เรื่องของโปรเจกต์ Sumi: ไฟล์นี้ไม่ได้อยู่ในโฟลเดอร์เรื่องของโปรเจกต์ที่ tsconfig.json ตั้งค่า @sumi/content-mapper ไว้",
+  "TypeScript's language server is not available: {0}": "ไม่สามารถใช้เซิร์ฟเวอร์ภาษาของ TypeScript ได้: {0}",
+  "Vite is not installed in {0}: add it to the project's devDependencies.": "ไม่ได้ติดตั้ง Vite ใน {0}: โปรดเพิ่มลงใน devDependencies ของโปรเจกต์",
+  "The dev server stopped before it was ready: see the terminal \"{0}\".": "เซิร์ฟเวอร์สำหรับพัฒนาหยุดทำงานก่อนพร้อมใช้งาน: ดูเทอร์มินัล \"{0}\"",
+  "The dev server did not answer within a minute: see the terminal \"{0}\".": "เซิร์ฟเวอร์สำหรับพัฒนาไม่ตอบสนองภายในหนึ่งนาที: ดูเทอร์มินัล \"{0}\"",
+  "Story flow": "ลำดับเรื่อง",
+  "This project has no stories yet.": "โปรเจกต์นี้ยังไม่มีเรื่อง",
+  "jumps to": "ข้ามไปที่",
+  "calls, then comes back": "เรียกแล้วกลับมา",
+  "Play from here": "เล่นจากตรงนี้",
+  "Starting the dev server…": "กำลังเริ่มเซิร์ฟเวอร์สำหรับพัฒนา…",
+  "Every line ID in this story is pinned already.": "ID บรรทัดทั้งหมดในเรื่องนี้ถูกตรึงไว้แล้ว",
+  "Line IDs pinned: {0}": "ID บรรทัดที่ตรึงแล้ว: {0}"
+}

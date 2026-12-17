@@ -1,0 +1,8 @@
+**
+!package.json
+!package.nls*.json
+!l10n/**
+!dist/extension.cjs
+!dist/flow.js
+!README.md
+!LICENSE

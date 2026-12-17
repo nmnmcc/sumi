@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "name": "@sumi/cli",
+  "description": "sumi command line: check, explore, i18n extract, ids pin, play",
+  "bin": {
+    "sumi": "./src/bin.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "effect": "4.2.1",
+    "@effect/platform-node": "4.2.1",
+    "@sumi/compiler": "workspace:*",
+    "@sumi/core": "workspace:*",
+    "typescript": "7.1.1-rc"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "files": [
+    "src"
+  ],
+  "devDependencies": {
+    "@sumi/content-mapper": "workspace:*"
+  }
+}
